@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://azat-a-87.github.io/sitemap.xml
